@@ -55,9 +55,9 @@ app.use((req, res, next) => {
 
 const port = process.env.PORT
 
-app.listen(port , () => {
+/* app.listen(port , () => {
     console.log("express is running on port", port)
-    })
+    }) */
 
 
-//export default app; 
+export default app; 
