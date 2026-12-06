@@ -1,6 +1,6 @@
 const express = require("express");
 const app = express();
-const db = require ('./models')
+//const db = require ('./models')
 const routes = require('./routes')
 const bodyParser = require('body-parser')
 require('dotenv').config()
@@ -29,7 +29,12 @@ app.use(express.static(path.join(__dirname, 'public')));
 //you need to use multer middleware to recieve form data through js formData object
 
 
-app.use('/', routes)
+app.get('/', (req, res ) => {
+
+    res.send ('welcom home')
+})
+
+//app.use('/', routes)
 
 
 
