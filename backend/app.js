@@ -42,10 +42,10 @@ app.use((req, res, next) => {
 
 
 //if an error raised anywhere in the application
-app.use((err, req, res, next) => {
+/* app.use((err, req, res, next) => {
     console.error(err)
     res.status(500).send('Something broke!')
-  })
+  }) */
 
 
 const port = process.env.PORT
