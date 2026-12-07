@@ -1,8 +1,8 @@
-/* require('dotenv').config()
+require('dotenv').config()
 const jsonwebtoken = require ('jsonwebtoken')
 
 
-
+/*
 const isloggedIn = (req, res, next) => {
     //try {
         const token = req.headers.authorization;
