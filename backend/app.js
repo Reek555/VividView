@@ -1,7 +1,7 @@
 const express = require("express");
 const app = express();
 const db = require ('./models')
-//const routes = require('./routes')
+const routes = require('./routes')
 const bodyParser = require('body-parser')
 require('dotenv').config()
 //var cors = require('cors')
@@ -34,7 +34,7 @@ app.get('/', (req, res ) => {
     res.send ('welcom home')
 })
 
-//app.use('/', routes)
+app.use('/', routes)
 
 
 
