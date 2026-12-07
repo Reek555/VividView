@@ -1,6 +1,6 @@
 const express = require("express");
 const app = express();
-//const db = require ('./models')
+const db = require ('./models')
 //const routes = require('./routes')
 const bodyParser = require('body-parser')
 require('dotenv').config()
@@ -40,9 +40,9 @@ app.get('/', (req, res ) => {
 
 
 //if the end point does't exist
-/* app.use((req, res, next) => {
+app.use((req, res, next) => {
     res.status(404).send('no such page!')
-}) */
+})
 
 
 
