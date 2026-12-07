@@ -1,8 +1,8 @@
 const express = require ('express');
 const router = express.Router();
-const { isloggedIn } = require('../middleware')
-const {isAdmin} = require ('../middleware/isAdmin.js')
-const controllers = require('../controllers')   // this whole odd shit can be fixed
+//const { isloggedIn } = require('../middleware')
+//const {isAdmin} = require ('../middleware/isAdmin.js')
+//const controllers = require('../controllers')   // this whole odd shit can be fixed
 const multer  = require('multer')
 const path = require('path')
 var fs = require('fs');
@@ -30,7 +30,7 @@ router.get('/home',  (req, res) => {
 
 //router.post ('/login', controllers.loginController)
 
-router.get ('/photos', controllers.photosController)
+//router.get ('/photos', controllers.photosController)
 
 
 
