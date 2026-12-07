@@ -1,4 +1,4 @@
-require('dotenv').config()
+/* require('dotenv').config()
 const jsonwebtoken = require ('jsonwebtoken')
 
 
@@ -18,4 +18,4 @@ const isloggedIn = (req, res, next) => {
 } 
 
 
-exports.isloggedIn = isloggedIn;
+exports.isloggedIn = isloggedIn; */
