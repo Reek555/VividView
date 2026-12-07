@@ -6,7 +6,7 @@ const bodyParser = require('body-parser')
 require('dotenv').config()
 //var cors = require('cors')
 const morgan = require('morgan')
-//const path = require('path');
+const path = require('path');
 
 
 app.use(bodyParser.urlencoded({extended: false}))
@@ -22,8 +22,8 @@ app.use(morgan('tiny'));
 
   */
 
-//app.use(express.static("public"))
-//app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static("public"))
+app.use(express.static(path.join(__dirname, 'public')));
 
 
 //you need to use multer middleware to recieve form data through js formData object
