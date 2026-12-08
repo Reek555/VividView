@@ -63,6 +63,14 @@ function Home ({user, yoffset, setYoffset}) {
               yoffset = {yoffset}
               setPhotos = {setPhotos}/>
 
+                        {/* <div> Go to the top 
+            <span>&uarr;</span>
+            </div> */}
+
+            <div style = {{background: 'white', textAlign: 'center', paddingBottom: 50}}> 
+              <a href="#top" style = {{color: 'inherit'}}>Back to top <span style = {{fontSize: 21}}>↑</span></a>
+            </div>
+
         </>
     )
 

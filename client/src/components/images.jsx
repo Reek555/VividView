@@ -93,7 +93,7 @@ function ColumnImg ({photo, subProps}) {
 
 
     return (
-        <div className = 'img-container'  >
+        <div className = 'img-container' >
             <img 
                 src = {photo.url} 
                 onClick={() => imgClickHandler(photo)}
