@@ -26,19 +26,19 @@ router.get('/home',  (req, res) => {
 })
 
 
-//router.post ('/register', controllers.registerController)
+router.post ('/register', controllers.registerController)
 
-//router.post ('/login', controllers.loginController)
+router.post ('/login', controllers.loginController)
 
-//router.get ('/photos', controllers.photosController)
+router.get ('/photos', controllers.photosController)
 
 
 
-//router.put ('/edit', isloggedIn, controllers.editController)
+router.put ('/edit', isloggedIn, controllers.editController)
 
-//router.delete ('/delete', isloggedIn, controllers.deleteController)
+router.delete ('/delete', isloggedIn, controllers.deleteController)
 
-//router.get('/profile', isloggedIn, controllers.profileController)
+router.get('/profile', isloggedIn, controllers.profileController)
 
 
 cloudinary.v2.config(JSON.parse(process.env.CLOUDINARY))
@@ -59,7 +59,7 @@ const upload = multer({
                     });
 
 
-//router.post('/upload', isloggedIn, upload.single('avatar') , controllers.uploadController)
+router.post('/upload', isloggedIn, upload.single('avatar') , controllers.uploadController)
 
 
 
@@ -100,11 +100,11 @@ function cloudinaryMiddle (req, res, next) {
 router.post('/upload', isloggedIn, upload.single('avatar') , cloudinaryMiddle ,controllers.uploadController)
  */
 
-//router.put('/like', isloggedIn, controllers.likeController)
+router.put('/like', isloggedIn, controllers.likeController)
 
-//router.put ('/insights', controllers.insightsController)
+router.put ('/insights', controllers.insightsController)
 
-//router.get ('/insights', isloggedIn, isAdmin, controllers.insightsController)
+router.get ('/insights', isloggedIn, isAdmin, controllers.insightsController)
 
 
 
