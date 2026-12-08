@@ -1,8 +1,8 @@
 const express = require ('express');
 const router = express.Router();
 const { isloggedIn } = require('../middleware/index.js')
-//const {isAdmin} = require ('../middleware/isAdmin.js')
-//const controllers = require('../controllers')   // this whole odd shit can be fixed
+const {isAdmin} = require ('../middleware/isAdmin.js')
+const controllers = require('../controllers')   // this whole odd shit can be fixed
 const multer  = require('multer')
 const path = require('path')
 var fs = require('fs');

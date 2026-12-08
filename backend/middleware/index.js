@@ -1,21 +1,21 @@
-//require('dotenv').config()
+require('dotenv').config()
 const jsonwebtoken = require ('jsonwebtoken')
 
 
-/*
+
 const isloggedIn = (req, res, next) => {
-    //try {
+    try {
         const token = req.headers.authorization;
         const decoded = jsonwebtoken.verify(token, process.env.JWT_SECRET)  //resolving the token to original data 
         
         req.currentUser = decoded
         next()
-    //}
-    //catch (e) {
+    }
+    catch (e) {
         //console.log(e)        
         //res.status(401).json('Not authorized!')
-   // }
+    }
 } 
 
 
-exports.isloggedIn = isloggedIn; */
+exports.isloggedIn = isloggedIn; 

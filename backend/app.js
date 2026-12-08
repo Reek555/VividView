@@ -34,7 +34,7 @@ app.get('/', (req, res ) => {
     res.send ('welcom home')
 })
 
-//app.use('/', routes)
+app.use('/', routes)
 
 
 
