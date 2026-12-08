@@ -4,7 +4,7 @@ const db = require ('./models')
 const routes = require('./routes')
 const bodyParser = require('body-parser')
 require('dotenv').config()
-//var cors = require('cors')
+var cors = require('cors')
 const morgan = require('morgan')
 const path = require('path');
 
@@ -14,13 +14,12 @@ app.use(bodyParser.json())
 app.use(morgan('tiny'));
 
 
-/* app.use(cors(
+app.use(cors(
   {
     origin: process.env.ORIGIN, 
 
 }))
 
-  */
 
 app.use(express.static("public"))
 app.use(express.static(path.join(__dirname, 'public')));
