@@ -19,11 +19,13 @@ export default function UploadsPage ({user, yoffset, setYoffset}) {
       .then((result) => {
       
       let results = result.data.reverse()
-      //results = results.filter(i => i.op == user.id) 
-      //if (Object.keys(results).length == 0 ){
-      //  return setPhotos()
-      //}
-      setPhotos(results); 
+      results = results.filter(i => i.op == user.id) 
+      if (Object.keys(results).length == 0 ){
+        return setPhotos()
+      }
+      else {setPhotos(results)}
+      //console.log(results)
+      //setPhotos(results); 
       })
   }, [user]) //why user? app > UploadPage > images ... app returns before user/user.id is set, even if we the user is set later useEffect[] only renders at the beginning; 
 
@@ -33,7 +35,7 @@ export default function UploadsPage ({user, yoffset, setYoffset}) {
         photos? 
         <div  style = {{marginTop: 50, minWidth: 600} }>
 
-            <Images imageProps = {{user, yoffset, setYoffset, setFormModalDisplay, activeImg, setActiveImg, photos: photos.filter(i => i.op == user.id), setPhotos}}/>
+            <Images imageProps = {{user, yoffset, setYoffset, setFormModalDisplay, activeImg, setActiveImg, photos: photos, setPhotos}}/>
 
             <UploadModal 
               activeImg = {activeImg} 
